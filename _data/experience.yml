@@ -1,4 +1,5 @@
-# "Experience" on the home page, oldest first: one stop per column on a straight line.
+# "Experience" on the home page, oldest first: one stop per column on a straight line, read left to right.
+# On phones the line is vertical, with the newest at the top.
 # kind: past (default) or now (where you are).
 - when: "2018"
   where: KAUST

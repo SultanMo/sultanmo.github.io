@@ -1,5 +1,5 @@
-# Co-authors whose names link to a page in the publication list.
-# Keys are last names, lowercase, without accents.
-"savvides":
-  - firstname: ["Marios", "M."]
-    url: https://www.ece.cmu.edu/directory/bios/savvides-marios.html
+# Co-authors whose names link to a page in the publication list (none for now).
+# Keys are last names, lowercase, without accents. Format:
+# "lastname":
+#   - firstname: ["First", "F."]
+#     url: https://example.com
